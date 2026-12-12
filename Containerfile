@@ -55,7 +55,6 @@ RUN curl -L https://github.com/rust-lang/rust-analyzer/releases/download/$RUST_A
 
 RUN cargo install cargo-c
 
-# NOTE: gupnp is disabled in libnice, triggers critical warnings and leaks.
 RUN git clone -b 1.28 https://gitlab.freedesktop.org/gstreamer/gstreamer && \
     git -C gstreamer checkout 1.28.10 && \
     git -C gstreamer am /patches/0001-Revert-avviddec-honor-decode-only-flag-from-buffers-.patch && \
@@ -108,7 +107,7 @@ RUN git clone -b 1.28 https://gitlab.freedesktop.org/gstreamer/gstreamer && \
        -Dgst-plugins-bad:x11=disabled \
        -Dgst-plugins-bad:zxing=disabled \
        -Dgst-plugins-ugly:gpl=enabled \
-       -Dlibnice:gupnp=disabled \
+       -Dlibnice=disabled \
      _build gstreamer/ && \
     meson compile -C _build && \
     meson install -C _build && \
