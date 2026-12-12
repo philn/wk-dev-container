@@ -54,7 +54,7 @@ mesa-libgbm-devel
 mold
 ninja-build
 openjpeg2-devel
-openssl-devel
+openssl3-devel
 openxr-devel
 pango-devel
 perl-CGI
