@@ -64,6 +64,7 @@ perl-FindBin
 perl-IPC-Cmd
 perl-JSON-PP
 perl-Time-HiRes
+perl-Time-Piece
 perl-autouse
 perl-bignum
 perl-version
