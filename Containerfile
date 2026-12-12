@@ -157,7 +157,7 @@ RUN /scripts/install-gst-plugins-rs.sh dav1d 0.15.4
 RUN /scripts/install-gst-plugins-rs.sh isobmff 0.15.4
 RUN /scripts/install-gst-plugins-rs.sh tracers 0.15.4
 
-RUN cargo install sccache@0.17.0
+RUN cargo install --features vendored-openssl sccache@0.17.0
 RUN /scripts/prepare-sccache.sh
 
 RUN /scripts/install-build-webkit.sh
