@@ -61,6 +61,7 @@ perl-CGI
 perl-English
 perl-File-Copy-Recursive
 perl-FindBin
+perl-IPC-Cmd
 perl-JSON-PP
 perl-Time-HiRes
 perl-autouse
